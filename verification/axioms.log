@@ -1,0 +1,7 @@
+'ThomsonN5.thomson_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThomsonN5.thomson_five_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThomsonN5.thomson_five : ∀ x ∈ ThomsonN5.SphereConfig 5,
+  ThomsonN5.coulombEnergy ThomsonN5.triBipyramid ≤ ThomsonN5.coulombEnergy x
+ThomsonN5.thomson_five_unique : ∀ x ∈ ThomsonN5.SphereConfig 5,
+  ThomsonN5.coulombEnergy x = ThomsonN5.coulombEnergy ThomsonN5.triBipyramid →
+    ∃ g σ, ∀ (i : Fin 5), x i = g (ThomsonN5.triBipyramid (σ i))

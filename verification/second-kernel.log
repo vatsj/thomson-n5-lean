@@ -1,0 +1,89 @@
+Build completed successfully (6 jobs).
+Cloning into '<repo>/formal/lean/.tools/nanoda_lib'...
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded equivalent v1.0.1
+  Downloaded memchr v2.7.6
+  Downloaded itoa v1.0.15
+  Downloaded cfg-if v1.0.0
+  Downloaded autocfg v1.1.0
+  Downloaded rand_core v0.10.1
+  Downloaded rustc-hash v1.1.0
+  Downloaded quote v1.0.35
+  Downloaded num-integer v0.1.47
+  Downloaded unicode-ident v1.0.12
+  Downloaded ryu v1.0.20
+  Downloaded semver v1.0.27
+  Downloaded serde_core v1.0.228
+  Downloaded proc-macro2 v1.0.103
+  Downloaded getrandom v0.4.3
+  Downloaded num-traits v0.2.19
+  Downloaded serde_derive v1.0.228
+  Downloaded chacha20 v0.10.2
+  Downloaded serde v1.0.228
+  Downloaded indexmap v2.13.0
+  Downloaded num-bigint v0.5.1
+  Downloaded rand v0.10.2
+  Downloaded hashbrown v0.16.1
+  Downloaded serde_json v1.0.145
+  Downloaded syn v2.0.111
+  Downloaded libc v0.2.180
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.12
+   Compiling serde_core v1.0.228
+   Compiling autocfg v1.1.0
+   Compiling serde v1.0.228
+   Compiling serde_json v1.0.145
+   Compiling ryu v1.0.20
+   Compiling equivalent v1.0.1
+   Compiling memchr v2.7.6
+   Compiling itoa v1.0.15
+   Compiling hashbrown v0.16.1
+   Compiling semver v1.0.27
+   Compiling rustc-hash v1.1.0
+   Compiling num-traits v0.2.19
+   Compiling indexmap v2.13.0
+   Compiling num-integer v0.1.47
+   Compiling quote v1.0.35
+   Compiling syn v2.0.111
+   Compiling serde_derive v1.0.228
+   Compiling num-bigint v0.5.1
+   Compiling nanoda_lib v0.4.19 (<repo>/formal/lean/.tools/nanoda_lib)
+    Finished `release` profile [optimized] target(s) in 11.13s
+ 6152012 330069767 <repo>/formal/lean/logs/second-kernel/thomson_n5.ndjson
+3b514282461ae7ed4eb2f41d6a36428ed7fa7698a6c910a3e4f945edae3f08f3 <repo>/formal/lean/logs/second-kernel/thomson_n5.ndjson
+
+== nanoda on the real export (expect: axioms propext, Quot.sound, Classical.choice; "Checked N declarations with no errors")
+theorem ThomsonN5.thomson_five :
+  forall (x : Fin (OfNat.ofNat 5) → ThomsonN5.R3),
+  Membership.mem (ThomsonN5.SphereConfig (OfNat.ofNat 5)) x → LE.le (ThomsonN5.coulombEnergy ThomsonN5.triBipyramid)
+    (ThomsonN5.coulombEnergy x) :=
+  _
+
+theorem ThomsonN5.thomson_five_unique :
+  forall (x : Fin (OfNat.ofNat 5) → ThomsonN5.R3),
+  Membership.mem (ThomsonN5.SphereConfig (OfNat.ofNat 5)) x → Eq (ThomsonN5.coulombEnergy x)
+      (ThomsonN5.coulombEnergy ThomsonN5.triBipyramid) →
+  Exists
+    (fun (g : LinearIsometryEquiv (RingHom.id Real) ThomsonN5.R3 ThomsonN5.R3) =>
+    Exists
+      (fun (σ : Equiv.Perm (Fin (OfNat.ofNat 5))) =>
+      forall (i : Fin (OfNat.ofNat 5)),
+      Eq (x i) (DFunLike.coe g (ThomsonN5.triBipyramid (DFunLike.coe σ i))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 46106 declarations with no errors
+
+== negative control: one certificate integer of Case1Data.cf changed by +1 (first entry of F0_d, 790328817936 -> 790328817937)
+negative control ok: nanoda rejected the tampered export
+thread 'main' (12232388) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+SECOND KERNEL: OK (real export accepted, tampered export rejected)

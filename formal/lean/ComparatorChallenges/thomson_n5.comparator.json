@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ComparatorChallenges.ThomsonN5",
+  "solution_module": "ThomsonN5.Solution",
+  "theorem_names": [
+    "ThomsonN5.thomson_five",
+    "ThomsonN5.thomson_five_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

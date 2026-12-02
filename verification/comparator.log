@@ -1,0 +1,68 @@
+Building ComparatorChallenges.ThomsonN5
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build ComparatorChallenges.ThomsonN5
+⚠ [8924/8924] Replayed ComparatorChallenges.ThomsonN5
+warning: ComparatorChallenges/ThomsonN5.lean:217:8: declaration uses `sorry`
+warning: ComparatorChallenges/ThomsonN5.lean:223:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec <repo>/formal/lean/.tools/lean4export/.lake/build/bin/lean4export ComparatorChallenges.ThomsonN5 -- Quot Quot.mk Quot.lift Quot.ind ThomsonN5.thomson_five ThomsonN5.thomson_five_unique propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ThomsonN5.thomson_five, ThomsonN5.thomson_five_unique, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ThomsonN5
+Building ThomsonN5.Solution
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build ThomsonN5.Solution
+⚠ [8926/8961] Replayed ThomsonN5.ThreePoint
+warning: ThomsonN5/ThreePoint.lean:162:30: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Set.domRestrict, v, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThomsonN5/ThreePoint.lean:207:65: This simp argument is unused:
+  Pi.star_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [matDot, Matrix.sum_apply, Matrix.vecMulVec_apply, star_trivial, dotProduct, Matrix.mulVec,
+    Finset.sum_mul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThomsonN5/ThreePoint.lean:244:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ThomsonN5/ThreePoint.lean:861:37: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [real_inner_smul_left] at h
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8928/8961] Replayed ThomsonN5.Cert
+warning: ThomsonN5/Cert.lean:48:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Cert.lean:48:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Cert.lean:49:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ThomsonN5/Cert.lean:49:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ThomsonN5/Cert.lean:74:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ThomsonN5/Cert.lean:74:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8936/8961] Replayed ThomsonN5.Typed
+warning: ThomsonN5/Typed.lean:316:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Typed.lean:319:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Typed.lean:319:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Typed.lean:320:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ThomsonN5/Typed.lean:320:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ThomsonN5/Typed.lean:360:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Typed.lean:360:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ThomsonN5/Typed.lean:323:27: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (8961 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec <repo>/formal/lean/.tools/lean4export/.lake/build/bin/lean4export ThomsonN5.Solution -- Quot Quot.mk Quot.lift Quot.ind ThomsonN5.thomson_five ThomsonN5.thomson_five_unique propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ThomsonN5.thomson_five, ThomsonN5.thomson_five_unique, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ThomsonN5.Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+real 169.97
+user 138.51
+sys 21.49
